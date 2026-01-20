@@ -18,13 +18,13 @@ export function Header() {
   const isActive = (path: string) => location === path;
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white border-b border-slate-200 shadow-sm">
-      <div className="bg-slate-900 text-white py-2 px-4 text-xs md:text-sm font-medium">
+    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+      <div className="bg-slate-900 text-white py-1.5 px-4 text-[10px] xs:text-xs md:text-sm font-medium">
         <div className="container mx-auto flex justify-between items-center">
-          <span>Western Cape's #1 Plumbing & Renovation Experts</span>
-          <a href="tel:+27824765278" className="flex items-center gap-2 hover:text-primary transition-colors">
-            <Phone className="h-4 w-4" />
-            <span>Emergency 24/7: 082 476 5278</span>
+          <span className="truncate mr-2">Western Cape's #1 Plumbing & Renovation Experts</span>
+          <a href="tel:+27824765278" className="flex items-center gap-1.5 hover:text-accent transition-colors shrink-0">
+            <Phone className="h-3.5 w-3.5" />
+            <span className="font-bold">082 476 5278</span>
           </a>
         </div>
       </div>

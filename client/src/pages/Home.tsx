@@ -72,7 +72,7 @@ export default function Home() {
                 <span className="h-2 w-2 rounded-full bg-green-400 animate-pulse"></span>
                 <span className="text-sm font-medium text-primary-foreground">Available 24/7 for Emergencies</span>
               </div>
-              <h1 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-6 text-shadow-lg">
+              <h1 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-6 text-white drop-shadow-md">
                 #1 Trusted Plumbing & Renovation Experts in the Western Cape
               </h1>
               <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl leading-relaxed">
