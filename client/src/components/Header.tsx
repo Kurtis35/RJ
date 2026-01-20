@@ -22,9 +22,9 @@ export function Header() {
       <div className="bg-slate-900 text-white py-2 px-4 text-xs md:text-sm font-medium">
         <div className="container mx-auto flex justify-between items-center">
           <span>Western Cape's #1 Plumbing & Renovation Experts</span>
-          <a href="tel:+27123456789" className="flex items-center gap-2 hover:text-primary transition-colors">
+          <a href="tel:+27824765278" className="flex items-center gap-2 hover:text-primary transition-colors">
             <Phone className="h-4 w-4" />
-            <span>Emergency 24/7: (021) 555-0123</span>
+            <span>Emergency 24/7: 082 476 5278</span>
           </a>
         </div>
       </div>

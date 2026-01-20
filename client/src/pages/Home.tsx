@@ -184,9 +184,9 @@ export default function Home() {
                   Request Service
                 </Button>
               </Link>
-              <a href="tel:+27123456789">
+              <a href="tel:+27824765278">
                 <Button size="lg" variant="outline" className="border-slate-600 text-white hover:bg-slate-800 hover:text-white font-semibold text-lg px-10 h-14 gap-2">
-                  <Phone className="h-5 w-5" /> Call (021) 555-0123
+                  <Phone className="h-5 w-5" /> Call 082 476 5278
                 </Button>
               </a>
             </div>

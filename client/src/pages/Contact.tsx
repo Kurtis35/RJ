@@ -68,7 +68,7 @@ export default function Contact() {
                       <div>
                         <h3 className="font-bold text-lg text-slate-900">Phone</h3>
                         <p className="text-slate-600 mb-1">24/7 Emergency Line</p>
-                        <a href="tel:+27123456789" className="text-xl font-bold text-primary hover:underline">(021) 555-0123</a>
+                        <a href="tel:+27824765278" className="text-xl font-bold text-primary hover:underline">082 476 5278</a>
                       </div>
                     </CardContent>
                   </Card>
