@@ -1,0 +1,132 @@
+You are a senior frontend architect, SEO specialist, and UI/UX designer.
+
+PROJECT NAME:
+RJ MASTER PLUMBING & RENOVATORS
+
+SCOPE:
+FRONTEND-ONLY WEBSITE
+NO backend
+NO database
+NO authentication
+NO CMS
+
+Target Market:
+Entire Western Cape, South Africa
+
+Primary Goal:
+Build the MOST SEO-OPTIMIZED plumbing & renovation website possible using ONLY frontend technologies.
+
+--------------------------------------------------
+TECH STACK (MANDATORY)
+--------------------------------------------------
+- React
+- Typescript
+- Tailwind CSS
+- shadcn/ui
+- lucide-react
+- class-variance-authority
+- @radix-ui/react-slot
+
+If missing:
+1. Initialize shadcn via CLI
+2. Install Tailwind CSS
+3. Ensure Typescript is enabled
+4. Use `/components/ui` as the standard component path
+Explain briefly why this structure matters.
+
+--------------------------------------------------
+CORE HERO (USING PROVIDED DYNAMIC HERO)
+--------------------------------------------------
+Use the supplied `dynamic-hero.tsx` component as inspiration.
+
+Customize it for:
+RJ MASTER PLUMBING & RENOVATORS
+
+Hero Content:
+Heading:
+"#1 Trusted Plumbing & Renovation Experts in the Western Cape"
+
+Tagline:
+"From emergency plumbing to full renovations — quality workmanship, fast response, and honest pricing."
+
+Button:
+"Get a Free Quote"
+
+Image:
+REAL Unsplash plumbing image (guaranteed to exist)
+
+Optional video:
+Plumber working / tools (fallback image if video fails)
+
+--------------------------------------------------
+SEO REQUIREMENTS (CRITICAL)
+--------------------------------------------------
+Implement FULL frontend SEO:
+
+- Semantic HTML5
+- h1–h6 hierarchy
+- Meta title & description per page
+- OpenGraph tags
+- JSON-LD Schema:
+  - LocalBusiness
+  - PlumbingService
+  - AggregateRating
+  - Service areas (Western Cape)
+
+Service area keywords must include:
+- Western Cape plumber
+- Emergency plumber Western Cape
+- Plumbing services Cape Town
+- Renovation services Western Cape
+
+--------------------------------------------------
+PAGES / SECTIONS
+--------------------------------------------------
+1. Home (SEO landing)
+2. Services
+   - Emergency Plumbing
+   - Blocked Drains
+   - Leak Detection
+   - Geysers
+   - Bathroom Renovations
+   - Kitchen Renovations
+3. Service Areas (Western Cape towns list)
+4. Reviews & Ratings
+5. Contact / Quote CTA
+
+--------------------------------------------------
+⭐ REVIEWS SYSTEM (FRONTEND ONLY)
+--------------------------------------------------
+Implement a 1–6 star review system:
+
+- Stars selectable (1 to 6)
+- Name + review text
+- Stored using localStorage
+- One review per browser
+- Calculate and display:
+  - Average rating
+  - Total reviews
+- Display disclaimer:
+  "Website reviews — not Google reviews"
+
+Include SEO schema for AggregateRating.
+
+--------------------------------------------------
+DESIGN SYSTEM
+--------------------------------------------------
+- Blue / dark slate palette (trust & water)
+- Premium contractor aesthetic
+- Rounded cards
+- Strong CTAs
+- Mobile-first
+- Fast load (no heavy libraries)
+
+--------------------------------------------------
+ICONS
+--------------------------------------------------
+lucide-react ONLY
+
+--------------------------------------------------
+FINAL GOAL
+--------------------------------------------------
+A lightning-fast, SEO-optimized, conversion-focused plumbing & renovation website that outperforms competitors visually and technically — ready for Google i
