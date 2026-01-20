@@ -1,18 +1,30 @@
-import { sql } from "drizzle-orm";
-import { pgTable, text, varchar } from "drizzle-orm/pg-core";
-import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
-export const users = pgTable("users", {
-  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
-  username: text("username").notNull().unique(),
-  password: text("password").notNull(),
+// Contact Form Schema - Used for validation on frontend and backend
+export const contactFormSchema = z.object({
+  name: z.string().min(2, "Name is required"),
+  email: z.string().email("Invalid email address"),
+  phone: z.string().min(10, "Phone number is required"),
+  service: z.string().min(1, "Please select a service"),
+  message: z.string().optional(),
 });
 
-export const insertUserSchema = createInsertSchema(users).pick({
-  username: true,
-  password: true,
+export type ContactFormData = z.infer<typeof contactFormSchema>;
+
+// Review Schema - Used for localStorage implementation
+export const reviewSchema = z.object({
+  id: z.string(),
+  name: z.string().min(2, "Name is required"),
+  rating: z.number().min(1).max(6), // 1-6 stars as requested
+  text: z.string().min(5, "Review text is required"),
+  date: z.string(),
 });
 
-export type InsertUser = z.infer<typeof insertUserSchema>;
-export type User = typeof users.$inferSelect;
+export type Review = z.infer<typeof reviewSchema>;
+
+// SEO Meta Types
+export interface SEOMeta {
+  title: string;
+  description: string;
+  canonical?: string;
+}
