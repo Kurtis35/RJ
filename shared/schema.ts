@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-// Contact Form Schema - Used for validation on frontend and backend
+// Contact Form Schema - Used for validation on frontend
 export const contactFormSchema = z.object({
   name: z.string().min(2, "Name is required"),
   email: z.string().email("Invalid email address"),

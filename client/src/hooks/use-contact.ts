@@ -1,5 +1,4 @@
 import { useMutation } from "@tanstack/react-query";
-import { api } from "@shared/routes";
 import { type ContactFormData } from "@shared/schema";
 import { useToast } from "@/hooks/use-toast";
 
@@ -8,17 +7,9 @@ export function useContact() {
 
   return useMutation({
     mutationFn: async (data: ContactFormData) => {
-      const res = await fetch(api.contact.submit.path, {
-        method: api.contact.submit.method,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-
-      if (!res.ok) {
-        throw new Error("Failed to submit inquiry");
-      }
-
-      return res.json();
+      // Simulate API call for pure frontend (Netlify ready)
+      console.log("Contact form submitted (Simulation):", data);
+      return new Promise((resolve) => setTimeout(resolve, 800));
     },
     onSuccess: () => {
       toast({
